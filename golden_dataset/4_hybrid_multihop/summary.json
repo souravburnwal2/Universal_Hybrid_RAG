@@ -1,0 +1,26 @@
+{
+  "total_test_cases": 10,
+  "category_distribution": {
+    "hybrid_cross_document": 10
+  },
+  "difficulty_distribution": {
+    "hard": 6,
+    "medium": 3,
+    "easy": 1
+  },
+  "query_pattern_distribution": {
+    "hybrid": 10
+  },
+  "target_table_coverage": {
+    "retail_business_sales_inventory_sales_transactions": 6,
+    "retail_business_sales_inventory_inventory": 2,
+    "retail_business_sales_inventory_business_faq": 2,
+    "retail_business_sales_inventory_business_policies": 3
+  },
+  "expected_tool_coverage": {
+    "search_policy_handbook": 9,
+    "execute_duckdb_query": 8,
+    "search_excel_free_text": 5
+  },
+  "must_abstain_count": 0
+}

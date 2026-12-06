@@ -1,0 +1,242 @@
+[
+  {
+    "id": "TC_PDF_001",
+    "category": "unstructured_policy_qa",
+    "difficulty": "medium",
+    "query_pattern": "unstructured_rag",
+    "input": "What is the return policy for unused products?",
+    "target_tables": [],
+    "expected_tools": [
+      "search_policy_handbook"
+    ],
+    "expected_chunk_ids": [
+      "retail_business_handbook_p1_text_c3"
+    ],
+    "expected_row_ids": [],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Unused products may be returned within 14 days of purchase if the customer has a receipt. Store staff will verify the purchase date and product condition before approving the return.",
+    "context": [
+      "Eligible unused products may be returned within 14 days of purchase when the customer has a receipt. Store staff should check the purchase date and product condition before approving a return."
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "precision_at_k",
+      "recall_at_k",
+      "mrr_at_k",
+      "hit_rate_at_k",
+      "faithfulness",
+      "answer_relevancy"
+    ]
+  },
+  {
+    "id": "TC_PDF_002",
+    "category": "unstructured_policy_qa",
+    "difficulty": "medium",
+    "query_pattern": "unstructured_rag",
+    "input": "How long does it take for a refund to be processed?",
+    "target_tables": [],
+    "expected_tools": [
+      "search_policy_handbook"
+    ],
+    "expected_chunk_ids": [
+      "retail_business_handbook_p1_text_c3"
+    ],
+    "expected_row_ids": [],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Refunds are generally processed within 5-7 business days for the payment provider to reflect the amount back to the original payment method.",
+    "context": [
+      "Approved refunds are sent to the original payment method. Customers should generally allow 5-7 business days for the payment provider to reflect the refund."
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "precision_at_k",
+      "recall_at_k",
+      "mrr_at_k",
+      "hit_rate_at_k",
+      "faithfulness",
+      "answer_relevancy"
+    ]
+  },
+  {
+    "id": "TC_PDF_003",
+    "category": "unstructured_policy_qa",
+    "difficulty": "medium",
+    "query_pattern": "unstructured_rag",
+    "input": "What is the maximum discount store staff can apply without approval?",
+    "target_tables": [],
+    "expected_tools": [
+      "search_policy_handbook"
+    ],
+    "expected_chunk_ids": [
+      "retail_business_handbook_p1_text_c3"
+    ],
+    "expected_row_ids": [],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "The maximum discount store staff can apply without approval is 10%.",
+    "context": [
+      "Store staff may apply discounts up to 10%. A discount greater than 10% requires approval from the regional manager before it is promised to a customer."
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "precision_at_k",
+      "recall_at_k",
+      "mrr_at_k",
+      "hit_rate_at_k",
+      "faithfulness",
+      "answer_relevancy"
+    ]
+  },
+  {
+    "id": "TC_PDF_004",
+    "category": "unstructured_policy_qa",
+    "difficulty": "medium",
+    "query_pattern": "unstructured_rag",
+    "input": "What specific actions should be taken when the Inventory worksheet indicates that stock levels are below the reorder level?",
+    "target_tables": [],
+    "expected_tools": [
+      "search_policy_handbook"
+    ],
+    "expected_chunk_ids": [
+      "retail_business_handbook_p1_text_c3"
+    ],
+    "expected_row_ids": [],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "When the Inventory worksheet indicates that stock levels are below the reorder level, the inventory team should raise a replenishment request within one business day.",
+    "context": [
+      "The Inventory worksheet identifies products whose current stock is below the reorder level. When stock is below that threshold, the inventory team should raise a replenishment request within one business day."
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "precision_at_k",
+      "recall_at_k",
+      "mrr_at_k",
+      "hit_rate_at_k",
+      "faithfulness",
+      "answer_relevancy"
+    ]
+  },
+  {
+    "id": "TC_PDF_005",
+    "category": "unstructured_policy_qa",
+    "difficulty": "medium",
+    "query_pattern": "unstructured_rag",
+    "input": "Can I cancel an unshipped order?",
+    "target_tables": [],
+    "expected_tools": [
+      "search_policy_handbook"
+    ],
+    "expected_chunk_ids": [
+      "retail_business_handbook_p1_text_c4"
+    ],
+    "expected_row_ids": [],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Yes, you can cancel an unshipped order.",
+    "context": [
+      "An unshipped order may be cancelled. Once an order has shipped, the customer must follow the return process. If a payment remains pending for more than 30 minutes, staff must verify the payment status before fulfilling the order."
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "precision_at_k",
+      "recall_at_k",
+      "mrr_at_k",
+      "hit_rate_at_k",
+      "faithfulness",
+      "answer_relevancy"
+    ]
+  },
+  {
+    "id": "TC_PDF_006",
+    "category": "unstructured_policy_qa",
+    "difficulty": "medium",
+    "query_pattern": "unstructured_rag",
+    "input": "What is the formula for calculating gross margin percentage?",
+    "target_tables": [],
+    "expected_tools": [
+      "search_policy_handbook"
+    ],
+    "expected_chunk_ids": [
+      "retail_business_handbook_p1_text_c2"
+    ],
+    "expected_row_ids": [],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "The formula for calculating gross margin percentage is: (selling price - unit cost) / selling price * 100.",
+    "context": [
+      "Revenue is the amount earned from a sale after discount. Cost is the business's product cost for the quantity sold. Profit is revenue minus cost. Gross margin percentage is (selling price - unit cost) / selling price * 100."
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "precision_at_k",
+      "recall_at_k",
+      "mrr_at_k",
+      "hit_rate_at_k",
+      "faithfulness",
+      "answer_relevancy"
+    ]
+  },
+  {
+    "id": "TC_PDF_007",
+    "category": "unstructured_policy_qa",
+    "difficulty": "medium",
+    "query_pattern": "unstructured_rag",
+    "input": "How should store revenue be reported?",
+    "target_tables": [],
+    "expected_tools": [
+      "search_policy_handbook"
+    ],
+    "expected_chunk_ids": [
+      "retail_business_handbook_p2_text_c5"
+    ],
+    "expected_row_ids": [],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Store revenue should be reported using the Revenue_INR field, which includes transaction discounts. Additionally, pending and refunded transactions should be excluded or reported separately when focusing on completed sales.",
+    "context": [
+      "When comparing store revenue, use the Revenue_INR field, which already accounts for transaction discounts. Exclude or separately report pending and refunded transactions when the business question calls for completed sales."
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "precision_at_k",
+      "recall_at_k",
+      "mrr_at_k",
+      "hit_rate_at_k",
+      "faithfulness",
+      "answer_relevancy"
+    ]
+  },
+  {
+    "id": "TC_PDF_008",
+    "category": "unstructured_policy_qa",
+    "difficulty": "medium",
+    "query_pattern": "unstructured_rag",
+    "input": "What should staff do if an online order payment has been pending for more than 30 minutes?",
+    "target_tables": [],
+    "expected_tools": [
+      "search_policy_handbook"
+    ],
+    "expected_chunk_ids": [
+      "retail_business_handbook_p2_text_c6"
+    ],
+    "expected_row_ids": [],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Staff must verify the payment status with Finance Operations before shipping the order.",
+    "context": [
+      "If an online order payment has been pending for more than 30 minutes, staff must verify payment status with Finance Operations before shipping the order."
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "precision_at_k",
+      "recall_at_k",
+      "mrr_at_k",
+      "hit_rate_at_k",
+      "faithfulness",
+      "answer_relevancy"
+    ]
+  }
+]

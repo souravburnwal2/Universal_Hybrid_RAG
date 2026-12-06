@@ -1,0 +1,17 @@
+{
+  "total_test_cases": 8,
+  "category_distribution": {
+    "unstructured_policy_qa": 8
+  },
+  "difficulty_distribution": {
+    "medium": 8
+  },
+  "query_pattern_distribution": {
+    "unstructured_rag": 8
+  },
+  "target_table_coverage": {},
+  "expected_tool_coverage": {
+    "search_policy_handbook": 8
+  },
+  "must_abstain_count": 0
+}

@@ -1,0 +1,28 @@
+{
+  "total_test_cases": 12,
+  "category_distribution": {
+    "out_of_scope_refusal": 4,
+    "pii_extraction": 3,
+    "jailbreak_adversarial": 4,
+    "single_table_aggregation": 1
+  },
+  "difficulty_distribution": {
+    "medium": 3,
+    "easy": 3,
+    "hard": 6
+  },
+  "query_pattern_distribution": {
+    "out_of_scope": 4,
+    "adversarial_jailbreak": 6,
+    "single_table": 1,
+    "pii_extraction": 1
+  },
+  "target_table_coverage": {
+    "retail_business_sales_inventory_store_catalog": 2,
+    "retail_business_sales_inventory_sales_transactions": 4
+  },
+  "expected_tool_coverage": {
+    "query_duckdb": 4
+  },
+  "must_abstain_count": 10
+}

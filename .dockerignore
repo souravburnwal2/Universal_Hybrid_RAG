@@ -1,0 +1,34 @@
+# Evaluation, Golden Dataset & Tests
+eval_golden_data_automation/
+golden_dataset/
+tests/
+.deepeval/
+eval_results.json
+query_test_report.json
+
+# Local Virtual Environment & Python Caches
+poc_venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & Local Logs (inject via runtime env vars)
+.env
+logs/
+*.log
+
+# Local Runtime Databases & Extensions (seeded from Data/ or mounted via volumes)
+analytics.duckdb
+analytics.duckdb.wal
+chroma_db/
+retail_data.db
+.duckdb_extensions/
+
+# Git & IDE Artifacts
+.git/
+.gitignore
+.vscode/
+.idea/

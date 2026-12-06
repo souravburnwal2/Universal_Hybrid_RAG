@@ -1,0 +1,302 @@
+[
+  {
+    "id": "TC_SEM_001",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "easy",
+    "query_pattern": "excel_free_text",
+    "input": "Where does approved refund money go and how many business days does it usually take to appear?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_policies"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      2
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Approved refunds are processed to the original payment method. Allow 5–7 business days for the payment provider to reflect the refund.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_policies, Target Row IDs: [2]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_002",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "easy",
+    "query_pattern": "excel_free_text",
+    "input": "Can cashiers give 15% discount or who needs to sign off on discounts above 10%?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_policies"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      3
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Store staff may apply discounts up to 10%. Discounts above 10% require regional manager approval.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_policies, Target Row IDs: [3]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_003",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "medium",
+    "query_pattern": "excel_free_text",
+    "input": "Under what condition can an item be brought back within two weeks?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_policies"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      1
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Customers may request a return within 14 days of purchase if the product is unused and the receipt is available.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_policies, Target Row IDs: [1]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_004",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "medium",
+    "query_pattern": "excel_free_text",
+    "input": "What is the mandatory turnaround time for raising replenishment once current stock breaches reorder level?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_policies"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      4
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "When stock is below the reorder level, the store should raise a replenishment request within one business day.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_policies, Target Row IDs: [4]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_005",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "medium",
+    "query_pattern": "excel_free_text",
+    "input": "If a customer parcel is already dispatched with courier, can staff cancel it immediately in the system?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_policies"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      5
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Unshipped orders can be cancelled. Shipped orders must follow the return process; they cannot be directly cancelled.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_policies, Target Row IDs: [5]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_006",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "easy",
+    "query_pattern": "excel_free_text",
+    "input": "What should store team do if customer online transaction status is stuck in pending?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_policies"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      6
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "If payment remains pending for more than 30 minutes, verify payment status before fulfilling the order.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_policies, Target Row IDs: [6]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_007",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "hard",
+    "query_pattern": "excel_free_text",
+    "input": "who approvs 15% discnt if costumer asks?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_faq"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      2
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "The regional manager must approve discounts above 10%.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_faq, Target Row IDs: [2]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_008",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "hard",
+    "query_pattern": "excel_free_text",
+    "input": "how mny days for refnd to show up in bank?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_faq"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      1
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Approved refunds generally appear within 5–7 business days, depending on the payment provider.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_faq, Target Row IDs: [1]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_009",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "easy",
+    "query_pattern": "excel_free_text",
+    "input": "What is the official return window for unused retail products?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_faq"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      6
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "Eligible unused products with a receipt may be returned within 14 days.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_faq, Target Row IDs: [6]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  },
+  {
+    "id": "TC_SEM_010",
+    "category": "excel_semantic_qualitative",
+    "difficulty": "medium",
+    "query_pattern": "excel_free_text",
+    "input": "Can an order be cancelled after it has been shipped to customer?",
+    "target_tables": [
+      "retail_business_sales_inventory_business_faq"
+    ],
+    "expected_tools": [
+      "search_excel_free_text"
+    ],
+    "expected_chunk_ids": [],
+    "expected_row_ids": [
+      4
+    ],
+    "expected_sql": null,
+    "expected_result": null,
+    "expected_output": "No. Shipped orders must follow the return process; only unshipped orders can be cancelled.",
+    "context": [
+      "Table: retail_business_sales_inventory_business_faq, Target Row IDs: [4]"
+    ],
+    "must_abstain": false,
+    "evaluation_metrics": [
+      "row_hit_rate_at_5",
+      "row_mrr_at_5",
+      "precision_at_k",
+      "recall_at_k"
+    ]
+  }
+]

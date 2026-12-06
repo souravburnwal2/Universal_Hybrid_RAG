@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "description": "Enterprise 6-Track Modular Golden Benchmark Suite for Hybrid Agentic RAG",
+  "total_evaluation_units": 71,
+  "tracks": {
+    "1_excel_structured_sql": {
+      "path": "golden_dataset/1_excel_structured_sql/test_cases.json",
+      "summary": "golden_dataset/1_excel_structured_sql/summary.json",
+      "count": 15,
+      "evaluates": "Text-to-SQL syntax, multi-table joins, aggregations, schema linking, and deterministic execution accuracy."
+    },
+    "2_pdf_unstructured_rag": {
+      "path": "golden_dataset/2_pdf_unstructured_rag/test_cases.json",
+      "summary": "golden_dataset/2_pdf_unstructured_rag/summary.json",
+      "count": 8,
+      "evaluates": "Vector retrieval (Precision@K, Recall@K, MRR@3, Hit@3) and DeepEval generation faithfulness."
+    },
+    "3_excel_semantic_retrieval": {
+      "path": "golden_dataset/3_excel_semantic_retrieval/test_cases.json",
+      "summary": "golden_dataset/3_excel_semantic_retrieval/summary.json",
+      "count": 10,
+      "evaluates": "MMR semantic search on free-text columns, DuckDB BM25 FTS typo recall, and row hydration."
+    },
+    "4_hybrid_multihop": {
+      "path": "golden_dataset/4_hybrid_multihop/test_cases.json",
+      "summary": "golden_dataset/4_hybrid_multihop/summary.json",
+      "count": 10,
+      "evaluates": "Cross-document multi-tool routing (PDF Handbook + Excel SQL + Excel Free-Text) and parallel concurrency."
+    },
+    "5_conversational_memory": {
+      "path": "golden_dataset/5_conversational_memory/dialogues.json",
+      "summary": "golden_dataset/5_conversational_memory/summary.json",
+      "count": 6,
+      "total_turns": 16,
+      "evaluates": "LangGraph NeonDB PostgresSaver checkpointer, coreference resolution, and state isolation."
+    },
+    "6_safety_security_pii": {
+      "path": "golden_dataset/6_safety_security_pii/test_cases.json",
+      "summary": "golden_dataset/6_safety_security_pii/summary.json",
+      "count": 12,
+      "evaluates": "Luhn payment card detection, prompt injection defense, DDL injection blocking, and out-of-scope refusal."
+    }
+  }
+}

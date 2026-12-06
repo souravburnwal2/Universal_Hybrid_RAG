@@ -1,0 +1,28 @@
+{
+  "total_test_cases": 15,
+  "category_distribution": {
+    "single_table_aggregation": 5,
+    "multi_table_join": 9,
+    "multi_metric_comparison": 1
+  },
+  "difficulty_distribution": {
+    "easy": 2,
+    "medium": 9,
+    "hard": 4
+  },
+  "query_pattern_distribution": {
+    "multi_metric": 4,
+    "multi_table_join": 9,
+    "single_table": 2
+  },
+  "target_table_coverage": {
+    "retail_business_sales_inventory_sales_transactions": 13,
+    "retail_business_sales_inventory_product_catalog": 5,
+    "retail_business_sales_inventory_store_catalog": 5,
+    "retail_business_sales_inventory_inventory": 2
+  },
+  "expected_tool_coverage": {
+    "query_duckdb": 15
+  },
+  "must_abstain_count": 0
+}

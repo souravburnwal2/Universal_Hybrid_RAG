@@ -1,0 +1,22 @@
+{
+  "total_test_cases": 10,
+  "category_distribution": {
+    "excel_semantic_qualitative": 10
+  },
+  "difficulty_distribution": {
+    "easy": 4,
+    "medium": 4,
+    "hard": 2
+  },
+  "query_pattern_distribution": {
+    "excel_free_text": 10
+  },
+  "target_table_coverage": {
+    "retail_business_sales_inventory_business_policies": 6,
+    "retail_business_sales_inventory_business_faq": 4
+  },
+  "expected_tool_coverage": {
+    "search_excel_free_text": 10
+  },
+  "must_abstain_count": 0
+}
