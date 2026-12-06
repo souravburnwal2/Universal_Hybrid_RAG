@@ -67,10 +67,22 @@ class TestValidationLayer(unittest.TestCase):
     def test_readonly_cursor_engine_enforcement(self):
         """Physical DuckDB read-only connection rejects writes at driver level."""
         import duckdb
-        from src.db.duckdb_client import get_duckdb_conn
-        with get_duckdb_conn(read_only=True) as conn:
-            with self.assertRaises(duckdb.InvalidInputException):
-                conn.execute("CREATE TABLE test_hack (id INT)")
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        from src.config import settings
+        from src.db.duckdb_client import get_duckdb_conn, reset_duckdb_pool
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_db = Path(tmpdir) / "test_ro.duckdb"
+            reset_duckdb_pool()
+            with patch.object(settings, "DUCKDB_PATH", tmp_db):
+                with get_duckdb_conn(read_only=False) as wconn:
+                    wconn.execute("CREATE TABLE sample_tbl (id INT)")
+                with get_duckdb_conn(read_only=True) as rconn:
+                    with self.assertRaises(duckdb.InvalidInputException):
+                        rconn.execute("CREATE TABLE test_hack (id INT)")
+                reset_duckdb_pool()
 
     def test_post_retrieval_negative_metric_raises(self):
         """Negative stock or price raises DataIntegrityValidationError."""
@@ -135,7 +147,21 @@ class TestValidationLayer(unittest.TestCase):
 
     def test_dynamic_sql_zero_rows_message(self):
         """Dynamic queries with 0 matching records report clear semantic message."""
-        result = execute_duckdb_query.invoke({"sql_query": "SELECT * FROM retail_business_sales_inventory_inventory WHERE current_stock > 999999"})
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        from src.config import settings
+        from src.db.duckdb_client import get_duckdb_conn, reset_duckdb_pool
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_db = Path(tmpdir) / "test_zero.duckdb"
+            reset_duckdb_pool()
+            with patch.object(settings, "DUCKDB_PATH", tmp_db):
+                with get_duckdb_conn(read_only=False) as wconn:
+                    wconn.execute("CREATE TABLE test_inventory (current_stock INT)")
+                    wconn.execute("INSERT INTO test_inventory VALUES (10)")
+                result = execute_duckdb_query.invoke({"sql_query": "SELECT * FROM test_inventory WHERE current_stock > 999999"})
+                reset_duckdb_pool()
         self.assertIn("0 matching records", result)
 
     def test_dynamic_sql_context_budget_truncation(self):
